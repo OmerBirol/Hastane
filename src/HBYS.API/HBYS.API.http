@@ -1,0 +1,6 @@
+@HBYS.API_HostAddress = http://localhost:5033
+
+GET {{HBYS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
